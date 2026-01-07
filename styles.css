@@ -1,0 +1,102 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.content{
+    width: 1350px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 31px 160px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+}
+nav ul a{
+    text-decoration: none;
+    padding: 10px;
+}
+nav ul button{
+    background-color: bisque;
+    border-radius: 5px;
+    box-shadow: 1px 2px;
+}
+.hello{
+    background-color:  rgba(198, 228, 214, 1);
+    display: flex;
+
+}
+section{
+    width: 1100px;
+    height: 800px;
+    margin: auto;
+
+}
+.hello{
+    padding:80px 100px ;
+
+}
+.hello .text{
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-style: Bold;
+font-size: 40px;
+font-weight: 500px;
+line-height: 67px;
+letter-spacing: 0%;
+text-align: left;
+
+}
+.hello button{
+    width: 270px;
+    height: 56px;
+    border-radius: 8px;
+background: rgba(0, 106, 80, 1);
+}
+.hello .img{
+    background-attachment: fixed;
+    background-position:cover;
+  
+}
+.amitt{
+    width:1100px;
+    height: 48px;
+    text-align: center;
+
+}
+.box{
+    width: 1100px;
+    height:244px;
+    display: flex;
+   
+    align-items: center;
+    margin: auto;
+
+
+}
+.box div{
+ /* Frame 2087325496 */
+width: 302px;
+height: 244px;
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 24;
+padding: 24px;
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 16px;
+background: rgba(255, 255, 255, 1);
+border-spacing: 24px;
+
+
+}
